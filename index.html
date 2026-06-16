@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>Maison Hêver — Luxury Mechanical Timepieces</title>
+    <meta
+      name="description"
+      content="Maison Hêver — luxury mechanical timepieces, hand-assembled in Geneva since 1947. Precision. Heritage. Time."
+    />
+
+    <!-- Open Graph -->
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Maison Hêver — Luxury Mechanical Timepieces" />
+    <meta
+      property="og:description"
+      content="Hand-assembled Swiss timepieces, measured in lifetimes. Precision. Heritage. Time."
+    />
+    <meta property="og:image" content="/images/hero-watch.jpg" />
+
+    <!-- Twitter -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Maison Hêver — Luxury Mechanical Timepieces" />
+    <meta
+      name="twitter:description"
+      content="Hand-assembled Swiss timepieces, measured in lifetimes."
+    />
+    <meta name="twitter:image" content="/images/hero-watch.jpg" />
+  </head>
+  <body>
+    <!-- Preloader (prevents FOUC; fades out from main.js) -->
+    <div id="preloader">
+      <span class="preloader__brand display">Maison Hêver</span>
+    </div>
+
+    <!-- Magnetic cursor -->
+    <div id="cursor-dot"></div>
+    <div id="cursor-ring"><span class="cursor-ring__label">Explore</span></div>
+
+    <!-- Each section mounts its own markup from JS -->
+    <div id="app">
+      <header id="nav"></header>
+      <main>
+        <section id="hero"></section>
+        <section id="collection"></section>
+        <section id="heritage"></section>
+        <section id="craftsmanship"></section>
+      </main>
+      <footer id="enquire" data-footer></footer>
+    </div>
+
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
